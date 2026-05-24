@@ -2,6 +2,13 @@
 
 A generic Next.js starter for building curated catalogs, product directories, or resource collections.
 
+Inspired by [select.supply](https://select.supply/).
+
+<img width="937" height="689" alt="image" src="https://github.com/user-attachments/assets/fd857971-e204-4a59-8f8f-ce82ccc4badd" />
+<img width="703" height="697" alt="image" src="https://github.com/user-attachments/assets/c83f5f1a-05f1-41d5-9d5f-008837c527c2" />
+<img width="715" height="681" alt="image" src="https://github.com/user-attachments/assets/c9c3c735-3476-4213-a410-20e6763d4b51" />
+<img width="738" height="650" alt="image" src="https://github.com/user-attachments/assets/6e76aac5-2985-42b4-8de0-eba869036867" />
+
 ## What changed
 
 - Domain-specific product and category data replaced with neutral sample content
